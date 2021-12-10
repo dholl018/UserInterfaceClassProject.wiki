@@ -1,0 +1,2 @@
+Welcome to the UserInterfaceClassProject wiki!
+This is a practice project to understand the Basics of CSS, JavaScript and HTML. The app was as introduction to Django REST framework. The webapp was meant to be used as a "Safety" hub for various companies. This hub was meant to have a log in page to restrict users but also be online via Heruko. The web app allowed users to post reports, comment on reports, and even allowed admins. The entire project is meant to be a living app. In other words, as I learn new frameworks or improve on my design the app will evolve accordingly.
